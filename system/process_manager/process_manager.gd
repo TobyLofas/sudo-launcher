@@ -28,13 +28,13 @@ func _process(_delta: float) -> void:
 		if int(result) == 0:
 			retire()
 
-func start_process(path: String = "") -> void:
+func start_process(path: String = "", args: String = "") -> void:
 	if not path: return
 	if process_mode == ProcessMode.PROCESS_MODE_ALWAYS: return
 	var _target_path : String = get_process_path_from_lnk(path)
 	var _target_name : String = _target_path.get_file().split(".")[0].to_lower()
 	var _pre_pids : Array = get_pids_by_name(_target_name)
-	OS.execute("cmd",["/c", "start", "/b", "/d", _target_path.get_base_dir(), _target_path.get_file()])
+	OS.execute("cmd",["/c", "start", "/b", "/d", _target_path.get_base_dir(), _target_path.get_file(), args])
 	var _post_pids : Array = get_pids_by_name(_target_name)
 	if not _post_pids: 
 		retire()

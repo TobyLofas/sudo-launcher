@@ -168,7 +168,7 @@ func start_game(_id: int = 0) -> void:
 	var manager : ProcessManager = ProcessManager.new()
 	manager.stopped.connect(stop_by_pid)
 	get_tree().root.add_child(manager)
-	manager.start_process(selected.path)
+	manager.start_process(selected.path, selected.args)
 	selected.pid = manager._target_pid
 	game_started.emit()
 
