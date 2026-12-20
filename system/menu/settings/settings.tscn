@@ -633,6 +633,7 @@ icon_alignment = 1
 layout_mode = 2
 
 [node name="ColorRect3" type="ColorRect" parent="." unique_id=971113408]
+visible = false
 custom_minimum_size = Vector2(0, 31)
 layout_mode = 1
 anchors_preset = 12
@@ -713,7 +714,7 @@ theme_override_styles/focus = ExtResource("4_o5d07")
 text = "SudoLauncher
 Version {ver}
  
-Copyright © 2025 LofasArts
+Copyright © 2026 LofasArts
  
 Licensed under the GNU General Public License v3.0.
  
@@ -940,6 +941,7 @@ shortcut_keys_enabled = false
 drag_and_drop_selection_enabled = false
 middle_mouse_paste_enabled = false
 virtual_keyboard_enabled = false
+scroll_vertical = 205.07407407407408
 scroll_fit_content_width = true
 
 [node name="HighlightPopup" type="PopupPanel" parent="." unique_id=697398550]
