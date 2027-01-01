@@ -35,8 +35,6 @@ func _ready() -> void:
 	game_list.add_theme_font_size_override("font_size", Global.library_font_size)
 	
 
-
-
 func _on_game_list_item_selected(index: int) -> void:
 	if filtered_library.size() != 0:
 		selected = filtered_library[index]
@@ -110,7 +108,7 @@ func _apply_filters() -> void:
 
 func _apply_ordering() -> void:
 	var sort_type = top_bar.sort_type.get_item_text(top_bar.sort_type.get_selected_id())
-	if sort_type == "Name":
+	if sort_type == "Title":
 		filtered_library.sort_custom(_sort_by_name)
 	elif sort_type == "Date":
 		filtered_library.sort_custom(_sort_by_year)
