@@ -9,13 +9,11 @@
 [ext_resource type="Script" uid="uid://dw53ua7xnjgnw" path="res://addons/icons-fonts/resources/FontIconSetting.gd" id="4_ups23"]
 [ext_resource type="Theme" uid="uid://cpmlnjjpqxqbk" path="res://system/menu/detail_panel/file_path_theme.tres" id="8_dl72k"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3j2dy"]
-content_margin_left = 5.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dckhi"]
+content_margin_left = 4.0
 content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
-bg_color = Color(0.09985284, 0.09985284, 0.09985284, 0)
-corner_detail = 1
 
 [sub_resource type="Resource" id="Resource_yrucj"]
 script = ExtResource("4_ups23")
@@ -23,12 +21,6 @@ icon_name = "tag"
 icon_size = 25
 
 [sub_resource type="LabelSettings" id="LabelSettings_h8c3f"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dckhi"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qb6ty"]
 content_margin_left = 4.0
@@ -89,13 +81,11 @@ shadow_color = Color(1, 0.411765, 0.411765, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qb6ty"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gcvsq"]
-content_margin_left = 5.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6l8nh"]
+content_margin_left = 4.0
 content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
-bg_color = Color(0.09985284, 0.09985284, 0.09985284, 0)
-corner_detail = 1
 
 [sub_resource type="Resource" id="Resource_epgg4"]
 script = ExtResource("4_ups23")
@@ -103,12 +93,6 @@ icon_name = "playlist-edit"
 icon_size = 36
 
 [sub_resource type="LabelSettings" id="LabelSettings_7j1wf"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6l8nh"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_kpgli"]
 content_margin_left = 4.0
@@ -211,7 +195,7 @@ layout_mode = 2
 layout_mode = 2
 tooltip_text = "Manage tags"
 mouse_default_cursor_shape = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_3j2dy")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_dckhi")
 script = ExtResource("3_qyu1u")
 layout_order = "Icon"
 icon_settings = SubResource("Resource_yrucj")
@@ -269,6 +253,7 @@ script = ExtResource("3_qyu1u")
 layout_order = "Icon"
 icon_settings = SubResource("Resource_08f2c")
 label_settings = SubResource("LabelSettings_dckhi")
+button_margin = 4
 style_normal = SubResource("StyleBoxEmpty_3j2dy")
 style_hover = SubResource("StyleBoxFlat_08f2c")
 metadata/_custom_type_script = "uid://pwyh8365is28"
@@ -336,7 +321,7 @@ size_flags_horizontal = 8
 size_flags_vertical = 8
 tooltip_text = "Edit game details"
 mouse_default_cursor_shape = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_gcvsq")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_6l8nh")
 script = ExtResource("3_qyu1u")
 layout_order = "Icon"
 layout_alignment = 0
